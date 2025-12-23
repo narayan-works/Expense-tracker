@@ -1,0 +1,506 @@
+date,description,amount,balance,account,sourceFile,category
+01/21,Carnegie Mellon Stud Acct PPD ID: 4250969449,-18488,1056.13,checking,20250121-statements-3066-.pdf,tution
+08/27,Carnegie Mellon Stud Acct PPD ID: 4250969449,-17988,784.38,checking,20240919-statements-3066-.pdf,tution
+01/17,Zelle Payment To Sathvik 23420917220,-204,19604.06,checking,20250121-statements-3066-.pdf,trip
+01/28,Zelle Payment To Sanju 23530966448,-600,1023.49,checking,20250220-statements-3066-.pdf,trip
+10/07,Zelle Payment To Anirudh Jpm99Aozlayt,-98.5,576.01,checking,20241018-statements-3066-.pdf,trip
+10/21,Zelle Payment To Anirudh Jpm99Apschgq,-204,107.4,checking,20241120-statements-3066-.pdf,trip
+01/02,Card Purchase 01/01 Uber *Trip Help.Uber.Com CA Card 5292,-64.13,796.14,checking,20250121-statements-3066-.pdf,transport
+01/02,Card Purchase 12/31 Mta*Nyct Paygo New York NY Card 5292,-2.9,884.23,checking,20250121-statements-3066-.pdf,transport
+01/02,Card Purchase 12/31 Mta*Nyct Paygo Recover New York NY Card,-2.9,887.13,checking,20250121-statements-3066-.pdf,transport
+01/03,Card Purchase With Pin 01/03 Sunoco 0645590100 Bedford PA Card 5292,-2.69,173.25,checking,20250121-statements-3066-.pdf,transport
+01/07,Card Purchase 01/02 Path Tapp Paygo Cp New Jersey NJ Card 5292,-2.75,160.02,checking,20250121-statements-3066-.pdf,transport
+01/21,Card Purchase 01/19 Lyft *1 Ride 01-17 Help.Lyft.Com CA Card,-8.74,19544.13,checking,20250121-statements-3066-.pdf,transport
+01/27,Card Purchase 01/26 Lyft *1 Ride 01-24 Help.Lyft.Com CA Card,-10.86,933.83,checking,20250220-statements-3066-.pdf,transport
+02/11,Card Purchase 02/11 Lyft *1 Ride 02-09 Help.Lyft.Com CA Card,-8.65,218.69,checking,20250220-statements-3066-.pdf,transport
+02/18,Card Purchase 02/18 Masabi Prtready2Ride 412-442-2000 PA Card,-2.75,164.83,checking,20250220-statements-3066-.pdf,transport
+02/26,Card Purchase With Pin 02/26 D & D Groceries Pittsburgh PA Card 5292,-25.99,54.72,checking,20250319-statements-3066-.pdf,transport
+04/04,Card Purchase 04/04 Lyft *1 Ride 04-02 Help.Lyft.Com CA Card,-11.93,20.85,checking,20250417-statements-3066-.pdf,transport
+04/15,Card Purchase 04/15 Lyft *1 Ride 04-13 Help.Lyft.Com CA Card,-12.32,43.68,checking,20250417-statements-3066-.pdf,transport
+05/05,Card Purchase 05/02 Uber *Eats Help.Uber.Com CA Card 5292,-20.99,609.48,checking,20250519-statements-3066-.pdf,transport
+05/06,Card Purchase 05/06 Masabi Prtready2Ride 412-442-2000 PA Card,-2.75,29.65,checking,20250519-statements-3066-.pdf,transport
+09/06,Card Purchase 09/06 Lyft *1 Ride 09-04 Help.Lyft.Com CA Card,-12.99,470.39,checking,20240919-statements-3066-.pdf,transport
+09/10,Card Purchase 09/10 Lyft *1 Ride 09-08 Help.Lyft.Com CA Card,-15.99,384.87,checking,20240919-statements-3066-.pdf,transport
+09/16,Card Purchase 09/13 Carnegie Mellon Dining Pittsburgh PA Card,-15,55.82,checking,20240919-statements-3066-.pdf,transport
+09/18,Card Purchase 09/18 Lyft *2 Rides 09-1 Help.Lyft.Com CA Card,-19.93,60.3,checking,20240919-statements-3066-.pdf,transport
+09/24,Zelle Payment From Yixi Wu Baccv9DR11Oc,9.96,21.9,checking,20241018-statements-3066-.pdf,transport
+09/25,Card Purchase 09/24 Carnegie Mellon Entrop Pittsburgh PA Card,-6.39,12.92,checking,20241018-statements-3066-.pdf,transport
+10/07,Card Purchase 10/05 Lyft *1 Ride 10-03 Help.Lyft.Com CA Card,-7.85,715.54,checking,20241018-statements-3066-.pdf,transport
+11/04,Card Purchase 11/01 Lyft *Cancel Fee Lyft.Com CA Card 5292,-6,628.31,checking,20241120-statements-3066-.pdf,transport
+12/09,Card Purchase 12/08 Masabi Prtready2Ride 412-442-2000 PA Card,-2.75,1212.29,checking,20241218-statements-3066-.pdf,transport
+12/09,Card Purchase 12/09 Masabi Prtready2Ride 412-442-2000 PA Card,-2.75,1209.54,checking,20241218-statements-3066-.pdf,transport
+12/09,Card Purchase 12/09 Masabi Prtready2Ride 412-442-2000 PA Card,-2.75,1182.73,checking,20241218-statements-3066-.pdf,transport
+12/10,Card Purchase 12/10 Masabi Prtready2Ride 412-442-2000 PA Card,-2.75,1179.98,checking,20241218-statements-3066-.pdf,transport
+12/18,Card Purchase 12/18 Dd *Doordash Aldi Www.Doordash. CA Card,-45.6,921.43,checking,20241218-statements-3066-.pdf,transport
+12/31,Card Purchase 12/30 Mta*Nyct Paygo New York NY Card 5292,-2.9,733.73,checking,20250121-statements-3066-.pdf,transport
+12/31,Card Purchase 12/30 Mta*Nyct Paygo New York NY Card 5292,-2.9,730.83,checking,20250121-statements-3066-.pdf,transport
+12/31,Card Purchase 12/30 Mta*Nyct Paygo New York NY Card 5292,-2.9,727.93,checking,20250121-statements-3066-.pdf,transport
+12/31,Card Purchase 12/31 Mta*Nyct Paygo New York NY Card 5292,-2.9,725.03,checking,20250121-statements-3066-.pdf,transport
+12/31,Card Purchase With Pin 12/31 Mta*Metrocard Machine New York NY Card,-35,690.03,checking,20250121-statements-3066-.pdf,transport
+01/02,01/01 Online Transfer To Chk ...3066 Transaction#: 23248687372,-200,112.72,checking,20250121-statements-3066-.pdf,transfer
+01/02,Online Transfer From Sav ...1935 Transaction#: 23248687372,200,890.03,checking,20250121-statements-3066-.pdf,transfer
+01/07,01/07 Online Transfer To Chk ...3066 Transaction#: 23308541229,-40,72.72,checking,20250121-statements-3066-.pdf,transfer
+01/07,Online Transfer From Sav ...1935 Transaction#: 23308541229,40,162.77,checking,20250121-statements-3066-.pdf,transfer
+01/10,Online Transfer From Chk ...3066 Transaction#: 23000622426,25,97.72,checking,20250121-statements-3066-.pdf,transfer
+01/10,Online Transfer To Sav ...1935 Transaction#: 23000622426,-25,25.55,checking,20250121-statements-3066-.pdf,transfer
+01/28,01/28 Online Transfer To Chk ...3066 Transaction#: 23530980815,-800,2168.84,checking,20250220-statements-3066-.pdf,transfer
+01/28,Online Transfer From Sav ...1935 Transaction#: 23530980815,800,1669.97,checking,20250220-statements-3066-.pdf,transfer
+02/10,Online Transfer From Chk ...3066 Transaction#: 23339457543,25,2193.84,checking,20250220-statements-3066-.pdf,transfer
+02/10,Online Transfer To Sav ...1935 Transaction#: 23339457543,-25,227.34,checking,20250220-statements-3066-.pdf,transfer
+03/03,03/01 Online Transfer To Chk ...3066 Transaction#: 23906495626,-700,3221.18,checking,20250319-statements-3066-.pdf,transfer
+03/03,03/03 Online Transfer To Chk ...3066 Transaction#: 23924713114,-1350,1871.18,checking,20250319-statements-3066-.pdf,transfer
+03/03,03/03 Online Transfer To Sav ...1935 Transaction#: 23924740904,-1350,75.78,checking,20250319-statements-3066-.pdf,transfer
+03/03,Online Transfer From Chk ...3066 Transaction#: 23924740904,1350,3921.18,checking,20250319-statements-3066-.pdf,transfer
+03/03,Online Transfer From Sav ...1935 Transaction#: 23906495626,700,3449.34,checking,20250319-statements-3066-.pdf,transfer
+03/03,Online Transfer From Sav ...1935 Transaction#: 23924713114,1350,2749.34,checking,20250319-statements-3066-.pdf,transfer
+03/04,03/04 Online Transfer To Chk ...3066 Transaction#: 23943545121,-500,1371.18,checking,20250319-statements-3066-.pdf,transfer
+03/04,Online Transfer From Sav ...1935 Transaction#: 23943545121,500,575.78,checking,20250319-statements-3066-.pdf,transfer
+03/10,Online Transfer From Chk ...3066 Transaction#: 23678721970,25,1396.18,checking,20250319-statements-3066-.pdf,transfer
+03/10,Online Transfer To Sav ...1935 Transaction#: 23678721970,-25,45.9,checking,20250319-statements-3066-.pdf,transfer
+03/17,03/16 Online Transfer To Chk ...3066 Transaction#: 24075188483,-50,1444.91,checking,20250319-statements-3066-.pdf,transfer
+03/17,Online Transfer From Sav ...1935 Transaction#: 24075188483,50,54.21,checking,20250319-statements-3066-.pdf,transfer
+03/18,03/18 Online Transfer To Chk ...3066 Transaction#: 24101998187,-50,1394.41,checking,20250319-statements-3066-.pdf,transfer
+03/18,03/18 Online Transfer To Chk ...3066 Transaction#: 24102007336,-0.5,1444.41,checking,20250319-statements-3066-.pdf,transfer
+03/18,Online Transfer From Sav ...1935 Transaction#: 24101998187,50,82.24,checking,20250319-statements-3066-.pdf,transfer
+03/18,Online Transfer From Sav ...1935 Transaction#: 24102007336,0.5,82.74,checking,20250319-statements-3066-.pdf,transfer
+03/25,03/25 Online Transfer To Chk ...3066 Transaction#: 24176790111,-20,1374.42,checking,20250417-statements-3066-.pdf,transfer
+03/25,Online Transfer From Sav ...1935 Transaction#: 24176790111,20,41.72,checking,20250417-statements-3066-.pdf,transfer
+03/27,03/27 Online Transfer To Chk ...3066 Transaction#: 24197752443,-20,1354.42,checking,20250417-statements-3066-.pdf,transfer
+03/27,Online Transfer From Sav ...1935 Transaction#: 24197752443,20,35.74,checking,20250417-statements-3066-.pdf,transfer
+03/28,03/28 Online Transfer To Chk ...3066 Transaction#: 24209663028,-30,1324.42,checking,20250417-statements-3066-.pdf,transfer
+03/28,Online Transfer From Sav ...1935 Transaction#: 24209663028,30,51.25,checking,20250417-statements-3066-.pdf,transfer
+03/31,03/31 Online Transfer To Chk ...3066 Transaction#: 24245672640,-20,1304.42,checking,20250417-statements-3066-.pdf,transfer
+03/31,Online Transfer From Sav ...1935 Transaction#: 24245672640,20,57.25,checking,20250417-statements-3066-.pdf,transfer
+04/02,04/02 Online Transfer To Chk ...3066 Transaction#: 24272567657,-50,1254.42,checking,20250417-statements-3066-.pdf,transfer
+04/02,Online Transfer From Sav ...1935 Transaction#: 24272567657,50,51.44,checking,20250417-statements-3066-.pdf,transfer
+04/07,04/05 Online Transfer To Chk ...3066 Transaction#: 24310773641,-550,704.42,checking,20250417-statements-3066-.pdf,transfer
+04/07,Online Transfer From Sav ...1935 Transaction#: 24310773641,550,570.85,checking,20250417-statements-3066-.pdf,transfer
+04/08,04/08 Online Transfer To Chk ...3066 Transaction#: 24347784773,-5,699.42,checking,20250417-statements-3066-.pdf,transfer
+04/08,Online Transfer From Sav ...1935 Transaction#: 24347784773,5,15.76,checking,20250417-statements-3066-.pdf,transfer
+04/10,04/10 Online Transfer To Chk ...3066 Transaction#: 24368124712,-50,674.42,checking,20250417-statements-3066-.pdf,transfer
+04/10,Online Transfer From Chk ...3066 Transaction#: 24003776280,25,724.42,checking,20250417-statements-3066-.pdf,transfer
+04/10,Online Transfer From Sav ...1935 Transaction#: 24368124712,50,58.76,checking,20250417-statements-3066-.pdf,transfer
+04/10,Online Transfer To Sav ...1935 Transaction#: 24003776280,-25,22.17,checking,20250417-statements-3066-.pdf,transfer
+04/14,04/13 Online Transfer To Chk ...3066 Transaction#: 24398838352,-50,624.42,checking,20250417-statements-3066-.pdf,transfer
+04/14,Online Transfer From Sav ...1935 Transaction#: 24398838352,50,64.9,checking,20250417-statements-3066-.pdf,transfer
+04/15,04/15 Online Transfer To Chk ...3066 Transaction#: 24423149301,-40,584.42,checking,20250417-statements-3066-.pdf,transfer
+04/15,Online Transfer From Sav ...1935 Transaction#: 24423149301,40,56,checking,20250417-statements-3066-.pdf,transfer
+04/21,04/21 Online Transfer To Chk ...3066 Transaction#: 24493921522,-40,544.43,checking,20250519-statements-3066-.pdf,transfer
+04/21,Online Transfer From Sav ...1935 Transaction#: 24493921522,40,65.93,checking,20250519-statements-3066-.pdf,transfer
+04/23,04/23 Online Transfer To Chk ...3066 Transaction#: 24514534840,-20,524.43,checking,20250519-statements-3066-.pdf,transfer
+04/23,Online Transfer From Sav ...1935 Transaction#: 24514534840,20,61.21,checking,20250519-statements-3066-.pdf,transfer
+04/28,04/26 Online Transfer To Chk ...3066 Transaction#: 24553555837,-20,890.95,checking,20250519-statements-3066-.pdf,transfer
+04/28,04/27 Online Transfer To Chk ...3066 Transaction#: 24561610201,-20,870.95,checking,20250519-statements-3066-.pdf,transfer
+04/28,Online Transfer From Sav ...1935 Transaction#: 24553555837,20,46.54,checking,20250519-statements-3066-.pdf,transfer
+04/28,Online Transfer From Sav ...1935 Transaction#: 24561610201,20,66.54,checking,20250519-statements-3066-.pdf,transfer
+05/02,05/02 Online Transfer To Chk ...3066 Transaction#: 24616869960,-20,850.95,checking,20250519-statements-3066-.pdf,transfer
+05/05,05/03 Online Transfer To Chk ...3066 Transaction#: 24639346136,-600,250.95,checking,20250519-statements-3066-.pdf,transfer
+05/05,Online Transfer From Sav ...1935 Transaction#: 24639346136,600,630.47,checking,20250519-statements-3066-.pdf,transfer
+05/07,05/07 Online Transfer To Chk ...3066 Transaction#: 24687974152,-20,230.95,checking,20250519-statements-3066-.pdf,transfer
+05/07,Online Transfer From Sav ...1935 Transaction#: 24687974152,20,49.65,checking,20250519-statements-3066-.pdf,transfer
+05/08,05/08 Online Transfer To Chk ...3066 Transaction#: 24696746613,-20,210.95,checking,20250519-statements-3066-.pdf,transfer
+05/08,05/08 Online Transfer To Chk ...3066 Transaction#: 24696836887,-20,190.95,checking,20250519-statements-3066-.pdf,transfer
+05/08,Online Transfer From Sav ...1935 Transaction#: 24696746613,20,69.65,checking,20250519-statements-3066-.pdf,transfer
+05/08,Online Transfer From Sav ...1935 Transaction#: 24696836887,20,89.65,checking,20250519-statements-3066-.pdf,transfer
+05/13,05/13 Online Transfer To Chk ...3066 Transaction#: 24750592159,-50,724.33,checking,20250519-statements-3066-.pdf,transfer
+05/13,Online Transfer From Chk ...3066 Transaction#: 24362266653,25,774.33,checking,20250519-statements-3066-.pdf,transfer
+05/13,Online Transfer From Sav ...1935 Transaction#: 24750592159,50,59.4,checking,20250519-statements-3066-.pdf,transfer
+05/13,Online Transfer To Sav ...1935 Transaction#: 24362266653,-25,34.4,checking,20250519-statements-3066-.pdf,transfer
+05/15,05/15 Online Transfer To Chk ...3066 Transaction#: 24778807903,-50,674.33,checking,20250519-statements-3066-.pdf,transfer
+05/15,Online Transfer From Sav ...1935 Transaction#: 24778807903,50,68.24,checking,20250519-statements-3066-.pdf,transfer
+05/19,05/19 Online Transfer To Chk ...3066 Transaction#: 24824236437,-50,624.33,checking,20250519-statements-3066-.pdf,transfer
+05/19,Online Transfer From Sav ...1935 Transaction#: 24824236437,50,67.97,checking,20250519-statements-3066-.pdf,transfer
+05/29,05/29 Online Transfer To Chk ...3066 Transaction#: 24930494175,-40,584.34,checking,20250618-statements-3066-.pdf,transfer
+05/29,Online Transfer From Sav ...1935 Transaction#: 24930494175,40,92.42,checking,20250618-statements-3066-.pdf,transfer
+06/02,06/01 Online Transfer To Chk ...3066 Transaction#: 24972595699,-550,34.34,checking,20250618-statements-3066-.pdf,transfer
+06/02,06/01 Online Transfer To Chk ...3066 Transaction#: 24977274660,-20,14.34,checking,20250618-statements-3066-.pdf,transfer
+06/02,Online Transfer From Sav ...1935 Transaction#: 24972595699,550,553.47,checking,20250618-statements-3066-.pdf,transfer
+06/02,Online Transfer From Sav ...1935 Transaction#: 24977274660,20,773.47,checking,20250618-statements-3066-.pdf,transfer
+06/10,Online Transfer From Chk ...3066 Transaction#: 24703627904,25,39.34,checking,20250618-statements-3066-.pdf,transfer
+06/10,Online Transfer To Sav ...1935 Transaction#: 24703627904,-25,123,checking,20250618-statements-3066-.pdf,transfer
+09/05,09/05 Online Transfer To Chk ...3066 Transaction#: 21959280946,-300,142.57,checking,20240919-statements-3066-.pdf,transfer
+09/05,Online Transfer From Sav ...1935 Transaction#: 21959280946,300,490.87,checking,20240919-statements-3066-.pdf,transfer
+09/10,Online Transfer From Chk ...3066 Transaction#: 21702860690,25,167.57,checking,20240919-statements-3066-.pdf,transfer
+09/10,Online Transfer To Sav ...1935 Transaction#: 21702860690,-25,357.38,checking,20240919-statements-3066-.pdf,transfer
+09/11,09/11 Online Transfer To Chk ...3066 Transaction#: 22024016634,-41,126.57,checking,20240919-statements-3066-.pdf,transfer
+09/11,Online Transfer From Sav ...1935 Transaction#: 22024016634,41,393.41,checking,20240919-statements-3066-.pdf,transfer
+09/17,09/17 Online Transfer To Chk ...3066 Transaction#: 22085880075,-50,76.57,checking,20240919-statements-3066-.pdf,transfer
+09/17,Online Transfer From Sav ...1935 Transaction#: 22085880075,50,105.82,checking,20240919-statements-3066-.pdf,transfer
+09/23,09/23 Online Transfer To Chk ...3066 Transaction#: 22148070935,-10,66.57,checking,20241018-statements-3066-.pdf,transfer
+09/23,Online Transfer From Sav ...1935 Transaction#: 22148070935,10,52.6,checking,20241018-statements-3066-.pdf,transfer
+09/30,09/28 Online Transfer To Chk ...3066 Transaction#: 22202243356,-50,244.8,checking,20241018-statements-3066-.pdf,transfer
+09/30,09/29 Online Transfer To Chk ...3066 Transaction#: 22211829953,-30,214.8,checking,20241018-statements-3066-.pdf,transfer
+09/30,Online Transfer From Sav ...1935 Transaction#: 22202243356,50,57.54,checking,20241018-statements-3066-.pdf,transfer
+09/30,Online Transfer From Sav ...1935 Transaction#: 22211829953,30,87.54,checking,20241018-statements-3066-.pdf,transfer
+10/07,10/06 Online Transfer To Chk ...3066 Transaction#: 22301533756,-170,44.8,checking,20241018-statements-3066-.pdf,transfer
+10/07,Online Transfer From Sav ...1935 Transaction#: 22301533756,170,723.39,checking,20241018-statements-3066-.pdf,transfer
+10/10,Online Transfer From Chk ...3066 Transaction#: 22009394952,25,69.8,checking,20241018-statements-3066-.pdf,transfer
+10/10,Online Transfer To Sav ...1935 Transaction#: 22009394952,-25,387.17,checking,20241018-statements-3066-.pdf,transfer
+10/21,10/21 Online Transfer To Chk ...3066 Transaction#: 22454009766,-30,39.8,checking,20241120-statements-3066-.pdf,transfer
+10/21,Online Transfer From Sav ...1935 Transaction#: 22454009766,30,328.83,checking,20241120-statements-3066-.pdf,transfer
+10/30,10/30 Online Transfer To Chk ...3066 Transaction#: 22543428214,-20,19.8,checking,20241120-statements-3066-.pdf,transfer
+10/30,Online Transfer From Sav ...1935 Transaction#: 22543428214,20,36.25,checking,20241120-statements-3066-.pdf,transfer
+11/01,11/01 Online Transfer To Chk ...3066 Transaction#: 22573399680,-18,1.8,checking,20241120-statements-3066-.pdf,transfer
+11/01,Online Transfer From Sav ...1935 Transaction#: 22573399680,18,669.31,checking,20241120-statements-3066-.pdf,transfer
+11/08,11/08 Online Transfer To Chk ...3066 Transaction#: 22653807558,-25,359.54,checking,20241120-statements-3066-.pdf,transfer
+11/08,Online Transfer From Chk ...3066 Transaction#: 22332921341,25,384.54,checking,20241120-statements-3066-.pdf,transfer
+11/08,Online Transfer From Sav ...1935 Transaction#: 22653807558,25,58.57,checking,20241120-statements-3066-.pdf,transfer
+11/08,Online Transfer To Sav ...1935 Transaction#: 22332921341,-25,8.33,checking,20241120-statements-3066-.pdf,transfer
+11/12,11/09 Online Transfer To Chk ...3066 Transaction#: 22670018959,-230,129.54,checking,20241120-statements-3066-.pdf,transfer
+11/12,11/10 Online Transfer To Chk ...3066 Transaction#: 22678151431,-50,79.54,checking,20241120-statements-3066-.pdf,transfer
+11/12,Online Transfer From Sav ...1935 Transaction#: 22670018959,230,238.33,checking,20241120-statements-3066-.pdf,transfer
+11/12,Online Transfer From Sav ...1935 Transaction#: 22678151431,50,288.33,checking,20241120-statements-3066-.pdf,transfer
+11/15,11/15 Online Transfer To Chk ...3066 Transaction#: 22728734004,-40,39.54,checking,20241120-statements-3066-.pdf,transfer
+11/15,Online Transfer From Sav ...1935 Transaction#: 22728734004,40,76.56,checking,20241120-statements-3066-.pdf,transfer
+11/19,11/19 Online Transfer To Chk ...3066 Transaction#: 22772068314,-20,19.54,checking,20241120-statements-3066-.pdf,transfer
+11/19,Online Transfer From Sav ...1935 Transaction#: 22772068314,20,109.71,checking,20241120-statements-3066-.pdf,transfer
+11/21,11/21 Online Transfer To Chk ...3066 Transaction#: 22793082438,-10,9.54,checking,20241218-statements-3066-.pdf,transfer
+11/21,Online Transfer From Sav ...1935 Transaction#: 22793082438,10,62.17,checking,20241218-statements-3066-.pdf,transfer
+11/22,11/22 Online Transfer To Chk ...3066 Transaction#: 22805392343,-20,117.05,checking,20241218-statements-3066-.pdf,transfer
+12/10,Online Transfer From Chk ...3066 Transaction#: 22649407673,25,142.05,checking,20241218-statements-3066-.pdf,transfer
+12/10,Online Transfer To Sav ...1935 Transaction#: 22649407673,-25,1154.98,checking,20241218-statements-3066-.pdf,transfer
+01/17,International Incoming Wire Fee,-15,2968.83,checking,20250121-statements-3066-.pdf,tata
+11/25,Zelle Payment From Venkata Mogili Bacnguj5Y8V7,1999,2043.07,checking,20241218-statements-3066-.pdf,tata
+11/25,Zelle Payment From Venkata Mogili Bacr3Wsc84Ys,1,2044.07,checking,20241218-statements-3066-.pdf,tata
+11/26,Zelle Payment From Venkata Mogili Backj8P75Ck0,2000,3391.47,checking,20241218-statements-3066-.pdf,tata
+03/03,Card Purchase 03/02 Claude.Ai Subscripti Anthropic.Com CA Card,-1.07,2829.27,checking,20250319-statements-3066-.pdf,subscriptions
+03/19,Recurring Card Purchase 03/19 Help.Max.Com Max.Com NY Card 5292,-5.34,58.47,checking,20250319-statements-3066-.pdf,subscriptions
+04/02,Recurring Card Purchase 04/02 Claude.Ai Subscripti Anthropic.Com CA,-1.07,50.37,checking,20250417-statements-3066-.pdf,subscriptions
+04/21,Recurring Card Purchase 04/19 Help.Max.Com Max.Com NY Card 5292,-5.34,86.59,checking,20250519-statements-3066-.pdf,subscriptions
+05/02,Recurring Card Purchase 05/02 Claude.Ai Subscripti Anthropic.Com CA,-1.07,30.47,checking,20250519-statements-3066-.pdf,subscriptions
+05/19,Recurring Card Purchase 05/19 Help.Max.Com Max.Com NY Card 5292,-5.34,62.63,checking,20250519-statements-3066-.pdf,subscriptions
+05/27,Recurring Card Purchase 05/23 Apple.Com/Bill 866-712-7753 CA Card 5292,-11.76,7.42,checking,20250618-statements-3066-.pdf,subscriptions
+06/02,Recurring Card Purchase 06/02 Claude.Ai Subscripti Anthropic.Com CA,-1.07,209.92,checking,20250618-statements-3066-.pdf,subscriptions
+11/04,Card Purchase 11/03 Manor Theatre Pittsburgh PA Card 5292,-17,570.61,checking,20241120-statements-3066-.pdf,subscriptions
+12/26,Recurring Card Purchase 12/25 Google *Youtube G.CO/Helppay# CA Card,-11.76,815.89,checking,20250121-statements-3066-.pdf,subscriptions
+01/02,Card Purchase 01/02 Met Museum of Art New York NY Card 5292,-34,200.44,checking,20250121-statements-3066-.pdf,shopping
+01/08,Card Purchase 01/07 Carnegie Mellon Bookst Pittsburg PA Card,-37.75,86.26,checking,20250121-statements-3066-.pdf,shopping
+01/28,Card Purchase 01/27 Amazon Mktpl*Zg4HI3S Amzn.Com/Bill WA,-46.48,1623.49,checking,20250220-statements-3066-.pdf,shopping
+01/29,Card Purchase 01/28 Carnegie Mellon Bookst Pittsburg PA Card,-29.07,994.42,checking,20250220-statements-3066-.pdf,shopping
+04/10,Card Purchase 04/08 Rita's # 78 - Korb Pittsburgh PA Card 5292,-4.59,54.17,checking,20250417-statements-3066-.pdf,shopping
+04/21,Card Purchase 04/19 Rita's # 78 - Korb Pittsburgh PA Card 5292,-5.34,81.25,checking,20250519-statements-3066-.pdf,shopping
+04/22,Card Purchase 04/21 Carnegie Mellon Entrop Pittsburgh PA Card,-7.88,43.7,checking,20250519-statements-3066-.pdf,shopping
+04/22,Card Purchase 04/21 Carnegie Mellon Entrop Pittsburgh PA Card,-6.48,51.58,checking,20250519-statements-3066-.pdf,shopping
+04/28,Card Purchase 04/25 Carnegie Mellon Dining Pittsburgh PA Card,-4.99,68.55,checking,20250519-statements-3066-.pdf,shopping
+04/28,Card Purchase 04/26 Rita's # 78 - Korb Pittsburgh PA Card 5292,-5.55,63,checking,20250519-statements-3066-.pdf,shopping
+05/16,Card Purchase 05/14 Omars Halal Grill Pittsburgh PA Card 5292,-16.03,52.21,checking,20250519-statements-3066-.pdf,shopping
+05/16,Card Purchase 05/15 Sq *Bodega Film Lab Pittsburgh PA Card 5292,-34.24,17.97,checking,20250519-statements-3066-.pdf,shopping
+05/23,Card Purchase 05/22 Dollar Plus Pittsburgh PA Card 5292,-1.53,19.18,checking,20250618-statements-3066-.pdf,shopping
+05/30,Card Purchase 05/29 Amazon Mktpl*Nn97U8M Amzn.Com/Bill WA,-28.57,3.47,checking,20250618-statements-3066-.pdf,shopping
+05/30,Card Purchase 05/30 Amazon Mktpl*Nn89E3D Amzn.Com/Bill WA,-60.38,32.04,checking,20250618-statements-3066-.pdf,shopping
+06/03,Card Purchase 06/02 Cloud 9 Smoke And Vape Pittsburgh PA Card,-24.71,185.21,checking,20250618-statements-3066-.pdf,shopping
+06/06,Card Purchase 06/05 Apple.Com/Bill 866-712-7753 CA Card 5292,-6.41,178.8,checking,20250618-statements-3066-.pdf,shopping
+06/13,Card Purchase 06/13 Google *Google Play G.CO/Helppay# CA Card,-10,98.24,checking,20250618-statements-3066-.pdf,shopping
+06/16,Card Purchase 06/13 Tate Britain London Card 5292,-2.73,95.51,checking,20250618-statements-3066-.pdf,shopping
+06/16,Foreign Exch Rt ADJ Fee 06/13 Tate Britain London Card 5292,-0.08,81.03,checking,20250618-statements-3066-.pdf,shopping
+08/19,Card Purchase 08/18 Carnegie Mellon Bookst Pittsburg PA Card,-8.55,18705.19,checking,20240819-statements-3066-.pdf,shopping
+08/19,Walmart.Com Purchase 031101111216219 Web ID: 9049999973,-38.15,18718.46,checking,20240819-statements-3066-.pdf,shopping
+08/19,Walmart.Com Purchase 031101111219330 Web ID: 9049999973,-53.49,18756.61,checking,20240819-statements-3066-.pdf,shopping
+08/19,Walmart.Com Purchase 031101111219376 Web ID: 9049999973,-84.8,18810.1,checking,20240819-statements-3066-.pdf,shopping
+08/27,Card Purchase 08/27 Amazon Mktpl*R48Pj77 Amzn.Com/Bill WA,-98.28,18772.38,checking,20240919-statements-3066-.pdf,shopping
+08/28,Card Purchase 08/27 Wushiland - Cmu Pittsburgh PA Card 5292,-5.71,787.67,checking,20240919-statements-3066-.pdf,shopping
+09/03,Card Purchase 09/02 Brueggers 3718 Pittsburgh PA Card 5292,-14.1,814.07,checking,20240919-statements-3066-.pdf,shopping
+09/09,Card Purchase 09/07 Wine And Spirits 0224 Pittsburgh PA Card 5292,-12.19,433.35,checking,20240919-statements-3066-.pdf,shopping
+09/10,Card Purchase 09/09 Carnegie Mellon Entrop Pittsburgh PA Card,-2.49,382.38,checking,20240919-statements-3066-.pdf,shopping
+09/11,Card Purchase 09/10 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,390.82,checking,20240919-statements-3066-.pdf,shopping
+09/24,Card Purchase 09/23 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,19.31,checking,20241018-statements-3066-.pdf,shopping
+09/27,Card Purchase 09/26 Carnegie Mellon Entrop Pittsburgh PA Card,-5.38,7.54,checking,20241018-statements-3066-.pdf,shopping
+09/30,Card Purchase 09/30 Amazon Mktpl*0X2Kr58 Amzn.Com/Bill WA,-34.94,52.6,checking,20241018-statements-3066-.pdf,shopping
+10/08,Card Purchase 10/07 Rite Aid 00274 Pittsburgh PA Card 5292,-2.69,1073.32,checking,20241018-statements-3066-.pdf,shopping
+10/09,Card Purchase 10/09 Google *Rusty Lake 855-836-3987 CA Card,-3.2,448.12,checking,20241018-statements-3066-.pdf,shopping
+10/11,Card Purchase 10/10 Forbes Convenience Mart Pittsburgh PA Card,-23.53,363.64,checking,20241018-statements-3066-.pdf,shopping
+10/15,Card Purchase 10/13 Tst* Mario's East Side Shadyside PA Card 5292,-5.5,353.89,checking,20241018-statements-3066-.pdf,shopping
+10/22,Card Purchase 10/22 Amazon Mktpl*An1B26W Amzn.Com/Bill WA,-56.58,50.82,checking,20241120-statements-3066-.pdf,shopping
+11/04,Card Purchase 11/02 Starbucks Store 00751 Pittsburgh PA Card,-6.37,621.94,checking,20241120-statements-3066-.pdf,shopping
+11/12,Card Purchase 11/11 Uniqlo USA LLC New York NY Card 5292,-209.6,78.73,checking,20241120-statements-3066-.pdf,shopping
+11/20,Zelle Payment To Rohithkrishna 22779105624,-4,52.17,checking,20241120-statements-3066-.pdf,shopping
+11/22,Card Purchase 11/22 Amazon Mktpl*Sy14F5B Amzn.Com/Bill WA,-9.53,70.05,checking,20241218-statements-3066-.pdf,shopping
+11/26,Card Purchase 11/25 Carnegie Mellon Dining Pittsburgh PA Card,-10.75,3380.72,checking,20241218-statements-3066-.pdf,shopping
+11/26,Zelle Payment To Sanju 22843534362,-900,2480.72,checking,20241218-statements-3066-.pdf,shopping
+11/27,Card Purchase 11/26 Amzn Mktp US*Wo3FL8D Amzn.Com/Bill WA,-21.18,2459.54,checking,20241218-statements-3066-.pdf,shopping
+11/27,Card Purchase 11/26 Amzn Mktp US*Z30Gh2E Amzn.Com/Bill WA,-31.79,2427.75,checking,20241218-statements-3066-.pdf,shopping
+11/27,Card Purchase 11/26 Avalon Exchange Pittsburgh PA Card 5292,-41.5,2378.76,checking,20241218-statements-3066-.pdf,shopping
+12/04,Card Purchase 12/03 Amazon Mktpl*Zl3Nt1H Amzn.Com/Bill WA,-42.3,1681.6,checking,20241218-statements-3066-.pdf,shopping
+12/09,Card Purchase 12/08 Amazon Mktpl*Zr2L88B Amzn.Com/Bill WA,-12.92,1215.04,checking,20241218-statements-3066-.pdf,shopping
+12/16,Card Purchase 12/14 Amazon Mktpl*Z11Lw7M Amzn.Com/Bill WA,-60.12,975.02,checking,20241218-statements-3066-.pdf,shopping
+12/23,Card Purchase 12/22 Ic* Instacart 888-246-7822 CA Card 5292,-26.76,894.67,checking,20250121-statements-3066-.pdf,shopping
+12/26,Card Purchase 12/25 Ebisu Life Store Pittsburgh PA Card 5292,-5.88,810.01,checking,20250121-statements-3066-.pdf,shopping
+01/02,Zelle Payment To Rohithkrishna 23248708223,-550,234.44,checking,20250121-statements-3066-.pdf,rent
+02/03,Zelle Payment To Nirmal 23586925283,-587,374.4,checking,20250220-statements-3066-.pdf,rent
+03/03,"Appfolio, Inc. F Web Pmts V354Z4 Web ID: 9001406550",-2.49,2820.78,checking,20250319-statements-3066-.pdf,rent
+03/03,Meyers Managemen Web Pmts Tlcpjc Web ID: 9001309850,-1395,1425.78,checking,20250319-statements-3066-.pdf,rent
+03/03,Zelle Payment From Rohithkrishna Saravanan 23924556471,1395,1399.34,checking,20250319-statements-3066-.pdf,rent
+03/03,Zelle Payment To Nirmal 23906520318,-650,2830.34,checking,20250319-statements-3066-.pdf,rent
+04/07,Zelle Payment To Rohith 24310791256,-550,20.85,checking,20250417-statements-3066-.pdf,rent
+05/05,Zelle Payment To Rohith 24639377266,-550,59.48,checking,20250519-statements-3066-.pdf,rent
+08/14,Zelle Payment To Kumar M M Mmrhs Jpm99Alypj3H,-1043,18957,checking,20240819-statements-3066-.pdf,rent
+09/03,Meyers Managemen Web Pmts Whhfmb Web ID: 9001309850,-569.13,217.17,checking,20240919-statements-3066-.pdf,rent
+09/03,"Appfolio, Inc. F Web Pmts Kqpwg4 Web ID: 9001406550",-2.49,786.3,checking,20240919-statements-3066-.pdf,rent
+09/11,Zelle Payment To Nirmal 22024010869,-310,80.82,checking,20240919-statements-3066-.pdf,rent
+10/02,Zelle Payment From Sukhender Beemidi Bacmv8SHR101,598,630.8,checking,20241018-statements-3066-.pdf,rent
+10/08,Zelle Payment To Nirmal 22315873970,-622,451.32,checking,20241018-statements-3066-.pdf,rent
+11/01,Zelle Payment From Shoaib Shafi Ahmed 22579151108,650,651.31,checking,20241120-statements-3066-.pdf,rent
+11/04,"Appfolio, Inc. F Web Pmts 8Pl2N4 Web ID: 9001406550",-2.49,568.12,checking,20241120-statements-3066-.pdf,rent
+11/04,Meyers Managemen Web Pmts 2N77Yb Web ID: 9001309850,-545,23.12,checking,20241120-statements-3066-.pdf,rent
+11/25,Zelle Payment To Shoaib US 22832603956,-650,1391.47,checking,20241218-statements-3066-.pdf,rent
+12/02,Zelle Payment To Rohithkrishna 22903202698,-550,1738.87,checking,20241218-statements-3066-.pdf,rent
+12/09,Zelle Payment To Nirmal 22973428560,-258,1247.62,checking,20241218-statements-3066-.pdf,rent
+12/09,Zelle Payment To Rohithkrishna 22973439972,-151,1505.62,checking,20241218-statements-3066-.pdf,rent
+01/17,Book Transfer Credit B/O: Idfc First Bank Limited Chennai India 60003-1 IN,22205.11,22783.83,checking,20250121-statements-3066-.pdf,loan
+06/02,Zelle Payment From Sanjana Bandaru 24988299252,200,753.47,checking,20250618-statements-3066-.pdf,loan
+08/14,Book Transfer Credit B/O: Idfc First Bank Limited Chennai India 60003-1 IN,20457.57,20457,checking,20240819-statements-3066-.pdf,loan
+01/21,Interest Payment,0.01,2968.84,checking,20250121-statements-3066-.pdf,income
+02/14,Carnegie Mellon Direct Dep PPD ID: 9111111101,120.31,2314.15,checking,20250220-statements-3066-.pdf,income
+02/20,Interest Payment,0.02,2314.17,checking,20250220-statements-3066-.pdf,income
+02/28,Carnegie Mellon Direct Dep PPD ID: 9111111101,257.01,2571.18,checking,20250319-statements-3066-.pdf,income
+03/19,Interest Payment,0.01,1394.42,checking,20250319-statements-3066-.pdf,income
+04/17,Interest Payment,0.01,584.43,checking,20250417-statements-3066-.pdf,income
+04/25,Carnegie Mellon Direct Dep PPD ID: 9111111101,386.52,910.95,checking,20250519-statements-3066-.pdf,income
+05/09,Carnegie Mellon Direct Dep PPD ID: 9111111101,558.38,749.33,checking,20250519-statements-3066-.pdf,income
+05/19,Interest Payment,0.01,624.34,checking,20250519-statements-3066-.pdf,income
+05/22,Discover Cash Award PPD ID: 7510020270,18.6,20.71,checking,20250618-statements-3066-.pdf,income
+08/27,Zelle Payment From Vikas Gundu Baczrqfb6Rxd,274,18879.24,checking,20240919-statements-3066-.pdf,income
+09/03,$100 For New Checking,100,843.12,checking,20240919-statements-3066-.pdf,income
+09/27,Carnegie Mellon Direct Dep PPD ID: 9111111101,228.23,294.8,checking,20241018-statements-3066-.pdf,income
+10/08,Carnegie Mellon Stud Acct PPD ID: 4250969449,500,1076.01,checking,20241018-statements-3066-.pdf,income
+11/08,Carnegie Mellon Direct Dep PPD ID: 9111111101,357.74,359.54,checking,20241120-statements-3066-.pdf,income
+11/22,Carnegie Mellon Direct Dep PPD ID: 9111111101,127.51,137.05,checking,20241218-statements-3066-.pdf,income
+12/20,Carnegie Mellon Direct Dep PPD ID: 9111111101,170.67,312.72,checking,20250121-statements-3066-.pdf,income
+01/08,Card Purchase 01/08 Ic* Instacart*Aldi Httpsinstacar CA Card 5292,-36.01,124.01,checking,20250121-statements-3066-.pdf,groceries
+01/27,Card Purchase 01/24 Ic* Instacart*Aldi Instacart.Com CA Card 5292,-41.56,952.89,checking,20250220-statements-3066-.pdf,groceries
+01/27,Card Purchase With Pin 01/26 D & D Groceries Pittsburgh PA Card 5292,-63.86,869.97,checking,20250220-statements-3066-.pdf,groceries
+02/04,Card Purchase 02/04 Ic* Instacart*Aldi Instacart.Com CA Card 5292,-36.18,273.42,checking,20250220-statements-3066-.pdf,groceries
+02/06,Card Purchase With Pin 02/06 Cvs/Pharmacy #04 04369 Pittsburgh PA,-8.29,252.34,checking,20250220-statements-3066-.pdf,groceries
+02/18,Card Purchase With Pin 02/18 D & D Groceries Pittsburgh PA Card 5292,-12.76,137.98,checking,20250220-statements-3066-.pdf,groceries
+02/24,Card Purchase With Pin 02/23 Giant-Eagle #003 1901 Pittsburgh PA Card,-22.57,95.43,checking,20250319-statements-3066-.pdf,groceries
+03/10,Card Purchase With Pin 03/10 D & D Groceries Pittsburgh PA Card 5292,-5.96,39.94,checking,20250319-statements-3066-.pdf,groceries
+03/31,Card Purchase With Pin 03/31 D & D Groceries Pittsburgh PA Card 5292,-26.93,18.93,checking,20250417-statements-3066-.pdf,groceries
+04/10,Card Purchase With Pin 04/10 Giant-Eagle #003 1901 Pittsburgh PA Card,-4.68,17.49,checking,20250417-statements-3066-.pdf,groceries
+04/21,Card Purchase 04/20 Forbes Convenience Mart Pittsburgh PA Card,-10.69,70.56,checking,20250519-statements-3066-.pdf,groceries
+04/22,Card Purchase 04/21 Salem's Market Cmu Pittsburgh PA Card 5292,-2.49,41.21,checking,20250519-statements-3066-.pdf,groceries
+04/28,Card Purchase 04/26 Salem's Market Cmu Pittsburgh PA Card 5292,-10.99,52.01,checking,20250519-statements-3066-.pdf,groceries
+05/08,Card Purchase With Pin 05/08 Bombay Market Pittsburgh PA Card 5292,-22.92,29.55,checking,20250519-statements-3066-.pdf,groceries
+05/09,Card Purchase 05/08 Dollar Plus Pittsburgh PA Card 5292,-20.15,9.4,checking,20250519-statements-3066-.pdf,groceries
+06/02,Card Purchase With Pin 06/01 D & D Groceries Pittsburgh PA Card 5292,-12.48,210.99,checking,20250618-statements-3066-.pdf,groceries
+08/15,Card Purchase With Pin 08/15 Target T-2757 6231 Pen Pittsburgh PA Card,-55.45,18901.55,checking,20240819-statements-3066-.pdf,groceries
+08/23,Card Purchase With Pin 08/23 7-Eleven Pittsburgh PA Card 5292,-13.13,18605.24,checking,20240919-statements-3066-.pdf,groceries
+09/03,Card Purchase 08/31 Target 00027573 Pittsburgh PA Card 5292,-6.27,828.17,checking,20240919-statements-3066-.pdf,groceries
+09/06,Card Purchase 09/05 Carnegie Mellon Entrop Pittsburgh PA Card,-4.59,465.8,checking,20240919-statements-3066-.pdf,groceries
+09/09,Card Purchase With Pin 09/08 D & D Groceries Pittsburgh PA Card 5292,-20.45,412.9,checking,20240919-statements-3066-.pdf,groceries
+09/10,Card Purchase With Pin 09/10 Giant-Eagle #003 1901 Pittsburgh PA Card,-4.97,352.41,checking,20240919-statements-3066-.pdf,groceries
+09/23,Card Purchase With Pin 09/23 Cvs/Pharmacy #04 04369 Pittsburgh PA,-18.4,11.94,checking,20241018-statements-3066-.pdf,groceries
+09/23,Card Purchase With Pin 09/21 Giant-Eagle #003 1901 Pittsburgh PA Card,-7.18,30.34,checking,20241018-statements-3066-.pdf,groceries
+09/30,Card Purchase With Pin 09/29 Giant-Eagle #003 1901 Pittsburgh PA Card,-14.21,38.39,checking,20241018-statements-3066-.pdf,groceries
+10/04,Card Purchase With Pin 10/04 Giant-Eagle #003 1901 Pittsburgh PA Card,-18.66,553.39,checking,20241018-statements-3066-.pdf,groceries
+10/04,Card Purchase 10/03 Aldi 69080 Pittsburgh Pittsburgh PA Card 5292,-50.78,572.05,checking,20241018-statements-3066-.pdf,groceries
+10/07,Card Purchase 10/06 Western Pennsylvania C Mill Run PA Card 5292,-6.36,674.51,checking,20241018-statements-3066-.pdf,groceries
+10/15,Card Purchase With Pin 10/14 Giant-Eagle #161 1705 Pittsburgh PA Card,-4.79,302.68,checking,20241018-statements-3066-.pdf,groceries
+10/15,Card Purchase With Pin 10/14 Leighow Oil Danville PA Card 5292,-3.85,298.83,checking,20241018-statements-3066-.pdf,groceries
+10/21,Card Purchase With Pin 10/19 D & D Groceries Pittsburgh PA Card 5292,-17.43,311.4,checking,20241120-statements-3066-.pdf,groceries
+10/31,Card Purchase 10/30 Carnegie Mellon Dining Pittsburgh PA Card,-12.99,1.31,checking,20241120-statements-3066-.pdf,groceries
+11/04,Card Purchase With Pin 11/02 Giant-Eagle #003 1901 Pittsburgh PA Card,-11.47,610.47,checking,20241120-statements-3066-.pdf,groceries
+11/05,Card Purchase With Pin 11/05 Giant-Eagle #003 1901 Pittsburgh PA Card,-16.76,36.36,checking,20241120-statements-3066-.pdf,groceries
+11/08,Card Purchase 11/07 Panda Supermarket LLC Pittsburgh PA Card,-25.24,33.33,checking,20241120-statements-3066-.pdf,groceries
+11/19,Card Purchase With Pin 11/19 D & D Groceries Pittsburgh PA Card 5292,-23.24,66.35,checking,20241120-statements-3066-.pdf,groceries
+11/20,Card Purchase With Pin 11/20 7-Eleven Pittsburgh PA Card 5292,-2.69,56.17,checking,20241120-statements-3066-.pdf,groceries
+11/29,Card Purchase With Pin 11/29 7-Eleven Pittsburgh PA Card 5292,-14.94,2341.64,checking,20241218-statements-3066-.pdf,groceries
+11/29,Card Purchase With Pin 11/29 D & D Groceries Pittsburgh PA Card 5292,-8.27,2356.58,checking,20241218-statements-3066-.pdf,groceries
+12/09,Card Purchase With Pin 12/07 D & D Groceries Pittsburgh PA Card 5292,-15.98,1227.96,checking,20241218-statements-3066-.pdf,groceries
+12/09,Card Purchase 12/07 Carnegie Mellon Bookst Pittsburg PA Card,-1.27,1246.35,checking,20241218-statements-3066-.pdf,groceries
+12/23,Card Purchase 12/23 Ic* Instacart*Aldi Httpsinstacar CA Card 5292,-24.23,862.65,checking,20250121-statements-3066-.pdf,groceries
+12/23,Card Purchase 12/22 Panda Supermarket LLC Pittsburgh PA Card,-7.79,886.88,checking,20250121-statements-3066-.pdf,groceries
+12/30,Card Purchase 12/28 2396 Great Clips At Sha Pittsburgh PA Card,-18,760.73,checking,20250121-statements-3066-.pdf,groceries
+01/02,Card Purchase 01/01 Tst*Zuckers Bagels - Ch New York NY Card,-11.7,784.44,checking,20250121-statements-3066-.pdf,food
+01/02,Card Purchase 12/31 Chelsea Papaya New York NY Card 5292,-12.91,871.32,checking,20250121-statements-3066-.pdf,food
+01/02,Card Purchase 12/31 Heytea Nyu New York NY Card 5292,-8.15,860.27,checking,20250121-statements-3066-.pdf,food
+01/03,Card Purchase 01/02 Sq *Nyc Meals Fast Food New York NY Card,-11.44,189,checking,20250121-statements-3066-.pdf,food
+01/03,Card Purchase 01/02 Tst*Hamburger America New York NY Card,-13.06,175.94,checking,20250121-statements-3066-.pdf,food
+01/06,Card Purchase 01/03 Big Booty Bakery New York NY Card 5292,-14.26,158.99,checking,20250121-statements-3066-.pdf,food
+01/06,Card Purchase 01/03 Sq *Ramen Mazete New York NY Card 5292,-22.26,122.77,checking,20250121-statements-3066-.pdf,food
+01/06,Card Purchase 01/03 Time Out Market NY Brooklyn NY Card 5292,-13.96,145.03,checking,20250121-statements-3066-.pdf,food
+01/09,Card Purchase 01/08 Chipotle 2410 Pittsburgh PA Card 5292,-20.43,65.83,checking,20250121-statements-3066-.pdf,food
+01/09,Card Purchase With Pin 01/09 Prantl`S Bakery -Squir Pittsburgh PA Card,-15.28,50.55,checking,20250121-statements-3066-.pdf,food
+01/15,Card Purchase 01/14 Carnegie Mellon Entrop Pittsburgh PA Card,-7.49,18.06,checking,20250121-statements-3066-.pdf,food
+01/16,Card Purchase 01/15 Carnegie Mellon Dining Pittsburgh PA Card,-10,8.06,checking,20250121-statements-3066-.pdf,food
+01/21,Card Purchase 01/18 Uber *Eats 8005928996 CA Card 5292,-51.19,19552.87,checking,20250121-statements-3066-.pdf,food
+01/22,Card Purchase 01/21 Carnegie Mellon Dining Pittsburgh PA Card,-25.98,1076.06,checking,20250220-statements-3066-.pdf,food
+01/22,Card Purchase 01/21 Carnegie Mellon Entrop Pittsburgh PA Card,-5.28,1102.04,checking,20250220-statements-3066-.pdf,food
+01/22,Pay IN 4 Deposit - Uber (...5095),51.19,1107.32,checking,20250220-statements-3066-.pdf,food
+01/23,Card Purchase 01/22 Carnegie Mellon Entrop Pittsburgh PA Card,-2.69,1073.37,checking,20250220-statements-3066-.pdf,food
+01/23,Card Purchase 01/22 Cmu Dining/Coffee Shop Pittsburgh PA Card,-4.2,1069.17,checking,20250220-statements-3066-.pdf,food
+01/24,01/23 Payment To Chase Pay IN 4 (...5095),-51.19,994.45,checking,20250220-statements-3066-.pdf,food
+01/24,Card Purchase 01/23 Forbes Convenience Mart Pittsburgh PA Card,-23.53,1045.64,checking,20250220-statements-3066-.pdf,food
+01/27,Card Purchase 01/24 Cmu Dining/Coffee Shop Pittsburgh PA Card,-8.2,944.69,checking,20250220-statements-3066-.pdf,food
+01/29,Card Purchase 01/28 Carnegie Mellon Entrop Pittsburgh PA Card,-4.58,989.84,checking,20250220-statements-3066-.pdf,food
+01/30,Card Purchase 01/29 Carnegie Mellon Entrop Pittsburgh PA Card,-2.49,987.35,checking,20250220-statements-3066-.pdf,food
+01/30,Card Purchase 01/29 Tst*Sushi Fuku 2 Pittsburgh PA Card 5292,-2.41,984.94,checking,20250220-statements-3066-.pdf,food
+01/31,Card Purchase 01/30 Sq *Tamarind Flavor of Pittsburgh PA Card,-23.54,961.4,checking,20250220-statements-3066-.pdf,food
+02/03,Card Purchase 02/02 Uber *Eats 8005928996 CA Card 5292,-23.8,309.6,checking,20250220-statements-3066-.pdf,food
+02/03,Zelle Payment To Rohithkrishna 23586949535,-41,333.4,checking,20250220-statements-3066-.pdf,food
+02/05,Card Purchase 02/04 Carnegie Mellon Entrop Pittsburgh PA Card,-4.69,268.73,checking,20250220-statements-3066-.pdf,food
+02/05,Card Purchase With Pin 02/05 7-Eleven Pittsburgh PA Card 5292,-3.62,265.11,checking,20250220-statements-3066-.pdf,food
+02/06,Card Purchase 02/05 Carnegie Mellon Entrop Pittsburgh PA Card,-4.48,260.63,checking,20250220-statements-3066-.pdf,food
+02/12,Card Purchase 02/11 Carnegie Mellon Entrop Pittsburgh PA Card,-4.18,214.51,checking,20250220-statements-3066-.pdf,food
+02/14,Card Purchase 02/13 Carnegie Mellon Entrop Pittsburgh PA Card,-5.89,208.62,checking,20250220-statements-3066-.pdf,food
+02/14,Card Purchase 02/13 Tst*Independent Pgh Pittsburgh PA Card 5292,-33.17,175.45,checking,20250220-statements-3066-.pdf,food
+02/18,Card Purchase 02/16 Carnegie Mellon Entrop Pittsburgh PA Card,-5.18,170.27,checking,20250220-statements-3066-.pdf,food
+02/18,Card Purchase 02/16 Carnegie Mellon Entrop Pittsburgh PA Card,-2.69,167.58,checking,20250220-statements-3066-.pdf,food
+02/18,Card Purchase 02/17 Carnegie Mellon Entrop Pittsburgh PA Card,-6.59,150.74,checking,20250220-statements-3066-.pdf,food
+02/18,Zelle Payment To Luke Berg Jpm99Aygmm12,-7.5,157.33,checking,20250220-statements-3066-.pdf,food
+02/20,Card Purchase 02/19 Carnegie Mellon Entrop Pittsburgh PA Card,-4.99,132.99,checking,20250220-statements-3066-.pdf,food
+02/21,Card Purchase 02/20 Carnegie Mellon Entrop Pittsburgh PA Card,-7.99,125,checking,20250319-statements-3066-.pdf,food
+02/21,Zelle Payment To 4129097908 Jpm99Aywyzdc,-7,118,checking,20250319-statements-3066-.pdf,food
+02/24,Card Purchase 02/23 Carnegie Mellon Dining Pittsburgh PA Card,-4.85,90.58,checking,20250319-statements-3066-.pdf,food
+02/25,Card Purchase 02/24 Carnegie Mellon Dining Pittsburgh PA Card,-3.69,86.89,checking,20250319-statements-3066-.pdf,food
+02/26,Card Purchase 02/25 Carnegie Mellon Dining Pittsburgh PA Card,-6.18,80.71,checking,20250319-statements-3066-.pdf,food
+02/27,Card Purchase 02/26 Carnegie Mellon Entrop Pittsburgh PA Card,-8.38,46.34,checking,20250319-statements-3066-.pdf,food
+02/27,Zelle Payment To Zell Jpm99Azk6I56,-7,39.34,checking,20250319-statements-3066-.pdf,food
+03/03,Zelle Payment From Nirmal Kumarasamy 23924614634,31,3480.34,checking,20250319-statements-3066-.pdf,food
+03/10,Card Purchase 03/09 Uber *Eats Help.Uber.Com CA Card 5292,-23.88,551.9,checking,20250319-statements-3066-.pdf,food
+03/12,Card Purchase 03/11 Carnegie Mellon Entrop Pittsburgh PA Card,-8.08,24.37,checking,20250319-statements-3066-.pdf,food
+03/12,Card Purchase 03/11 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,32.45,checking,20250319-statements-3066-.pdf,food
+03/12,Card Purchase With Pin 03/12 7-Eleven Pittsburgh PA Card 5292,-10.08,14.29,checking,20250319-statements-3066-.pdf,food
+03/13,Card Purchase 03/12 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,4.21,checking,20250319-statements-3066-.pdf,food
+03/13,Card Purchase 03/12 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,6.8,checking,20250319-statements-3066-.pdf,food
+03/14,Carnegie Mellon Direct Dep PPD ID: 9111111101,98.73,1494.91,checking,20250319-statements-3066-.pdf,food
+03/17,Card Purchase 03/16 Carnegie Mellon Dining Pittsburgh PA Card,-12.49,32.24,checking,20250319-statements-3066-.pdf,food
+03/17,Card Purchase 03/16 Carnegie Mellon Dining Pittsburgh PA Card,-6.59,47.62,checking,20250319-statements-3066-.pdf,food
+03/17,Card Purchase 03/16 Carnegie Mellon Dining Pittsburgh PA Card,-2.89,44.73,checking,20250319-statements-3066-.pdf,food
+03/19,Card Purchase 03/18 Raising Canes 0934 Pittsburgh PA Card 5292,-18.93,63.81,checking,20250319-statements-3066-.pdf,food
+03/20,Zelle Payment To Gh Jpm99B1Ze9Qg,-7,51.47,checking,20250417-statements-3066-.pdf,food
+03/21,Zelle Payment To Ava 24135537683,-7,44.47,checking,20250417-statements-3066-.pdf,food
+03/24,Card Purchase 03/19 Carnegie Mellon Dining Pittsburgh PA Card,-8.28,36.19,checking,20250417-statements-3066-.pdf,food
+03/24,Card Purchase 03/21 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,33.6,checking,20250417-statements-3066-.pdf,food
+03/24,Card Purchase 03/23 Carnegie Mellon Entrop Pittsburgh PA Card,-5.38,28.22,checking,20250417-statements-3066-.pdf,food
+03/24,Zelle Payment To Ajth Jpm99B2CR781,-6.5,21.72,checking,20250417-statements-3066-.pdf,food
+03/26,Card Purchase 03/19 Carnegie Mellon Dining Pittsburgh PA Card,-8.28,41.72,checking,20250417-statements-3066-.pdf,food
+03/26,Card Purchase 03/25 Carnegie Mellon Dining Pittsburgh PA Card,-25.98,15.74,checking,20250417-statements-3066-.pdf,food
+03/26,Card Purchase Return 03/19 Carnegie Mellon Dining Pittsburgh PA Card,8.28,50,checking,20250417-statements-3066-.pdf,food
+03/27,Card Purchase 03/26 Carnegie Mellon Entrop Pittsburgh PA Card,-7.49,28.25,checking,20250417-statements-3066-.pdf,food
+03/27,Zelle Payment To Moe Jpm99B2Qkhu4,-7,21.25,checking,20250417-statements-3066-.pdf,food
+03/28,Zelle Payment To Ghhk Jpm99B2U2T4T,-7,44.25,checking,20250417-statements-3066-.pdf,food
+03/28,Zelle Payment To Gj Kb 24209253062,-7,37.25,checking,20250417-statements-3066-.pdf,food
+03/31,Card Purchase 03/29 Carnegie Mellon Dining Pittsburgh PA Card,-11.39,45.86,checking,20250417-statements-3066-.pdf,food
+04/01,Card Purchase 04/01 Dd *Doordashdashpass Doordash.Com CA,-9.99,8.94,checking,20250417-statements-3066-.pdf,food
+04/01,Zelle Payment To Maple 24261447860,-7.5,1.44,checking,20250417-statements-3066-.pdf,food
+04/03,Card Purchase 04/02 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,32.78,checking,20250417-statements-3066-.pdf,food
+04/03,Card Purchase 04/02 Sq *Mommalicious Food T Pittsburgh PA Card,-15,35.37,checking,20250417-statements-3066-.pdf,food
+04/07,Card Purchase With Pin 04/06 7-Eleven Pittsburgh PA Card 5292,-3.09,17.76,checking,20250417-statements-3066-.pdf,food
+04/07,Zelle Payment To D33 Jpm99B42L7S3,-7,10.76,checking,20250417-statements-3066-.pdf,food
+04/08,Zelle Payment To Aveng1011Gmail.Com Jpm99B46F6Yt,-7,8.76,checking,20250417-statements-3066-.pdf,food
+04/10,Zelle Payment To Michelle 24368358005,-7,47.17,checking,20250417-statements-3066-.pdf,food
+04/11,Card Purchase 04/10 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,14.9,checking,20250417-statements-3066-.pdf,food
+04/14,Card Purchase 04/13 Carnegie Mellon Dining Pittsburgh PA Card,-5.9,51,checking,20250417-statements-3066-.pdf,food
+04/14,Zelle Payment To 4127263165 Jpm99B4N2Egm,-8,56.9,checking,20250417-statements-3066-.pdf,food
+04/16,Card Purchase 04/15 Cmu Post Office Pittsburgh PA Card 5292,-5.81,37.87,checking,20250417-statements-3066-.pdf,food
+04/16,Card Purchase 04/15 Ctlp*Vend 1800-766-872 Warren OH Card 5292,-4.6,33.27,checking,20250417-statements-3066-.pdf,food
+04/16,Card Purchase 04/15 Ctlp*Vend 1800-766-872 Warren OH Card 5292,-2.85,30.42,checking,20250417-statements-3066-.pdf,food
+04/17,Card Purchase 04/16 Carnegie Mellon Entrop Pittsburgh PA Card,-4.49,25.93,checking,20250417-statements-3066-.pdf,food
+04/21,Zelle Payment From Emma Wong Back9Pmwuivw,6,91.93,checking,20250519-statements-3066-.pdf,food
+04/21,Zelle Payment From Sanjana Bandaru 24473697654,20,85.93,checking,20250519-statements-3066-.pdf,food
+04/21,Zelle Payment To 4257667151 Jpm99B5L2Gke,-6,64.56,checking,20250519-statements-3066-.pdf,food
+04/21,Zelle Payment To 8582528711 Jpm99B5L42Be,-6.5,58.06,checking,20250519-statements-3066-.pdf,food
+04/23,Card Purchase 04/23 Uber *Eats Help.Uber.Com CA Card 5292,-26.67,34.54,checking,20250519-statements-3066-.pdf,food
+04/23,Zelle Payment To 4257667151 Jpm99B5Vv8Xq,-7,20.04,checking,20250519-statements-3066-.pdf,food
+04/23,Zelle Payment To Alexo 24512241258,-7.5,27.04,checking,20250519-statements-3066-.pdf,food
+04/24,Zelle Payment From Tony Qu Bacjb34Bmv9X,6.5,26.54,checking,20250519-statements-3066-.pdf,food
+04/28,Card Purchase 04/26 Salem's Market Cmu Pittsburgh PA Card 5292,-11.47,40.54,checking,20250519-statements-3066-.pdf,food
+04/28,Zelle Payment From Benton Tameling Bec0Jdq5MA0T,7,73.54,checking,20250519-statements-3066-.pdf,food
+04/28,Zelle Payment To 9175651202 24559310493,-5,35.54,checking,20250519-statements-3066-.pdf,food
+04/28,Zelle Payment To Hdbx Jpm99B6Fw57N,-7,18.54,checking,20250519-statements-3066-.pdf,food
+04/28,Zelle Payment To Leo Jpm99B6Dvqv0,-10,25.54,checking,20250519-statements-3066-.pdf,food
+04/30,Zelle Payment To Daniel Jpm99B6OR7My,-7,11.54,checking,20250519-statements-3066-.pdf,food
+05/05,Card Purchase 05/03 Tst*Sushi Fuku 2 Pittsburgh PA Card 5292,-2.41,57.07,checking,20250519-statements-3066-.pdf,food
+05/05,Card Purchase With Pin 05/03 D & D Groceries Pittsburgh PA Card 5292,-24.67,32.4,checking,20250519-statements-3066-.pdf,food
+05/08,Card Purchase 05/07 Tst*Noodle House Oakland PA Card 5292,-28.14,61.51,checking,20250519-statements-3066-.pdf,food
+05/08,Card Purchase 05/07 Tst*The Milkshake Facto Pittsburgh PA Card,-9.04,52.47,checking,20250519-statements-3066-.pdf,food
+05/14,Card Purchase 05/13 Starbucks Store 02900 Pittsburgh PA Card,-11.93,22.47,checking,20250519-statements-3066-.pdf,food
+05/14,Card Purchase 05/13 Starbucks Store 02900 Pittsburgh PA Card,-4.23,18.24,checking,20250519-statements-3066-.pdf,food
+05/19,Card Purchase With Pin 05/19 Aldi 69052 Robinson Twp PA Card 5292,-15.89,44.6,checking,20250519-statements-3066-.pdf,food
+05/19,Card Purchase With Pin 05/19 Ikea Pittsburgh Rest Pittsburgh PA Card,-2.14,60.49,checking,20250519-statements-3066-.pdf,food
+05/21,Card Purchase 05/20 Tst*Butterjoint Pittsburgh PA Card 5292,-7.49,37.11,checking,20250618-statements-3066-.pdf,food
+05/29,Zelle Payment From Sanjana Bandaru 24929740604,45,52.42,checking,20250618-statements-3066-.pdf,food
+06/09,Card Purchase 06/08 Salem's Market Cmu Pittsburgh PA Card 5292,-25.85,152.95,checking,20250618-statements-3066-.pdf,food
+06/10,Card Purchase 06/09 Cmu Dining/Coffee Shop Pittsburgh PA Card,-4.95,148,checking,20250618-statements-3066-.pdf,food
+06/12,Card Purchase 06/11 Py *Laynes Chicken Fing Pittsburgh PA Card,-14.76,108.24,checking,20250618-statements-3066-.pdf,food
+06/16,Card Purchase 06/13 Carnegie Mellon Dining Pittsburgh PA Card,-14.4,81.11,checking,20250618-statements-3066-.pdf,food
+08/19,Card Purchase 08/16 Cmu Dining/Coffee Shop Pittsburgh PA Card,-6.65,18894.9,checking,20240819-statements-3066-.pdf,food
+08/19,Card Purchase 08/18 Uber Eats Help.Uber.Com CA Card 5292,-4.72,18713.74,checking,20240819-statements-3066-.pdf,food
+08/20,Card Purchase 08/19 Chipotle 2410 Pittsburgh PA Card 5292,-11.56,18693.63,checking,20240919-statements-3066-.pdf,food
+08/20,Card Purchase 08/20 Uber Eats Help.Uber.Com CA Card 5292,-52.93,18640.7,checking,20240919-statements-3066-.pdf,food
+08/22,Card Purchase 08/21 Carnegie Mellon Dining Pittsburgh PA Card,-10.39,18630.31,checking,20240919-statements-3066-.pdf,food
+08/27,Card Purchase 08/26 Carnegie Mellon Entrop Pittsburgh PA Card,-5.08,18870.66,checking,20240919-statements-3066-.pdf,food
+08/27,Card Purchase 08/26 Cmu Dining/Coffee Shop Pittsburgh PA Card,-3.5,18875.74,checking,20240919-statements-3066-.pdf,food
+08/28,Card Purchase 08/27 Chipotle 2410 Pittsburgh PA Card 5292,-8.66,779.01,checking,20240919-statements-3066-.pdf,food
+08/28,Zelle Payment From Tejal Kotkar Pncaa0Mpa28M,9,793.38,checking,20240919-statements-3066-.pdf,food
+08/29,Card Purchase 08/28 Carnegie Mellon Dining Pittsburgh PA Card,-21.5,757.51,checking,20240919-statements-3066-.pdf,food
+08/30,Card Purchase 08/29 Carnegie Mellon Dining Pittsburgh PA Card,-11.9,743.12,checking,20240919-statements-3066-.pdf,food
+08/30,Card Purchase 08/29 Carnegie Mellon Entrop Pittsburgh PA Card,-2.49,755.02,checking,20240919-statements-3066-.pdf,food
+09/03,Card Purchase 08/30 Carnegie Mellon Entrop Pittsburgh PA Card,-8.68,834.44,checking,20240919-statements-3066-.pdf,food
+09/03,Card Purchase With Pin 09/02 D & D Groceries Pittsburgh PA Card 5292,-25.28,788.79,checking,20240919-statements-3066-.pdf,food
+09/04,Card Purchase 09/03 Carnegie Mellon Dining Pittsburgh PA Card,-26.3,190.87,checking,20240919-statements-3066-.pdf,food
+09/05,Card Purchase 09/04 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,483.38,checking,20240919-statements-3066-.pdf,food
+09/09,Card Purchase 09/08 Chipotle 2410 Pittsburgh PA Card 5292,-12.04,400.86,checking,20240919-statements-3066-.pdf,food
+09/09,Zelle Payment From Sanjana Bandaru 21983795955,10,475.8,checking,20240919-statements-3066-.pdf,food
+09/09,Zelle Payment To Sanju 21983781882,-30.26,445.54,checking,20240919-statements-3066-.pdf,food
+09/17,Card Purchase 09/16 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,103.23,checking,20240919-statements-3066-.pdf,food
+09/17,Zelle Payment To Shoaib US 22085796376,-23,80.23,checking,20240919-statements-3066-.pdf,food
+09/18,Card Purchase 09/17 Carnegie Mellon Dining Pittsburgh PA Card,-9.39,50.91,checking,20240919-statements-3066-.pdf,food
+09/20,Card Purchase 09/19 Carnegie Mellon Bookst Pittsburg PA Card,-8.31,42.6,checking,20241018-statements-3066-.pdf,food
+09/23,Card Purchase 09/20 Carnegie Mellon Dining Pittsburgh PA Card,-12.49,40.11,checking,20241018-statements-3066-.pdf,food
+09/23,Card Purchase 09/20 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,37.52,checking,20241018-statements-3066-.pdf,food
+10/01,Card Purchase 09/30 Carnegie Mellon Entrop Pittsburgh PA Card,-5.59,32.8,checking,20241018-statements-3066-.pdf,food
+10/02,Card Purchase 10/01 Carnegie Mellon Entrop Pittsburgh PA Card,-7.97,622.83,checking,20241018-statements-3066-.pdf,food
+10/07,Card Purchase 10/04 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,712.95,checking,20241018-statements-3066-.pdf,food
+10/07,Card Purchase 10/04 Wine And Spirits 0224 Pittsburgh PA Card 5292,-32.08,680.87,checking,20241018-statements-3066-.pdf,food
+10/09,Card Purchase 10/09 Uber *Eats Help.Uber.Com CA Card 5292,-35.95,412.17,checking,20241018-statements-3066-.pdf,food
+10/11,Card Purchase 10/10 Sq *Pink Box Bakery Caf Pittsburgh PA Card,-4.25,359.39,checking,20241018-statements-3066-.pdf,food
+10/15,Card Purchase 10/13 Tst* Mario's East Side Shadyside PA Card 5292,-5,307.47,checking,20241018-statements-3066-.pdf,food
+10/23,Card Purchase 10/22 Carnegie Mellon Entrop Pittsburgh PA Card,-5.59,45.23,checking,20241120-statements-3066-.pdf,food
+10/25,Card Purchase 10/24 Carnegie Mellon Dining Pittsburgh PA Card,-28.98,16.25,checking,20241120-statements-3066-.pdf,food
+10/30,Card Purchase 10/29 Carnegie Mellon Entrop Pittsburgh PA Card,-5.48,30.77,checking,20241120-statements-3066-.pdf,food
+10/30,Card Purchase With Pin 10/30 D & D Groceries Pittsburgh PA Card 5292,-8.98,21.79,checking,20241120-statements-3066-.pdf,food
+10/31,Card Purchase 10/30 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,14.3,checking,20241120-statements-3066-.pdf,food
+11/01,Zelle Payment From Shoaib Shafi Ahmed 22578660496,1,670.31,checking,20241120-statements-3066-.pdf,food
+11/01,Zelle Payment To Nirmal 22582402669,-36,634.31,checking,20241120-statements-3066-.pdf,food
+11/04,Card Purchase 11/02 It's Dogg'N It Pittsburgh PA Card 5292,-1.99,608.48,checking,20241120-statements-3066-.pdf,food
+11/04,Card Purchase 11/04 Uber *Eats Help.Uber.Com CA Card 5292,-20.87,587.61,checking,20241120-statements-3066-.pdf,food
+11/05,Zelle Payment From Sanjana Bandaru 22621897747,30,53.12,checking,20241120-statements-3066-.pdf,food
+11/07,Card Purchase 11/06 Carnegie Mellon Entrop Pittsburgh PA Card,-2.79,33.57,checking,20241120-statements-3066-.pdf,food
+11/12,Card Purchase 11/11 Carnegie Mellon Dining Pittsburgh PA Card,-21.5,57.23,checking,20241120-statements-3066-.pdf,food
+11/12,Card Purchase 11/12 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,49.74,checking,20241120-statements-3066-.pdf,food
+11/13,Card Purchase 11/12 Carnegie Mellon Entrop Pittsburgh PA Card,-2.79,46.95,checking,20241120-statements-3066-.pdf,food
+11/14,Card Purchase 11/13 Carnegie Mellon Dining Pittsburgh PA Card,-10.39,36.56,checking,20241120-statements-3066-.pdf,food
+11/15,Card Purchase 11/14 Carnegie Mellon Dining Pittsburgh PA Card,-3.69,72.87,checking,20241120-statements-3066-.pdf,food
+11/18,Card Purchase 11/15 Carnegie Mellon Dining Pittsburgh PA Card,-25.98,39.71,checking,20241120-statements-3066-.pdf,food
+11/18,Card Purchase 11/15 Carnegie Mellon Dining Pittsburgh PA Card,-7.18,65.69,checking,20241120-statements-3066-.pdf,food
+11/19,Card Purchase 11/19 Amazon Mktpl*Zq8Gc1O Amzn.Com/Bill WA,-20.12,89.59,checking,20241120-statements-3066-.pdf,food
+11/19,Zelle Payment From Sanjana Bandaru 22772067096,50,89.71,checking,20241120-statements-3066-.pdf,food
+11/20,Card Purchase 11/20 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,58.86,checking,20241120-statements-3066-.pdf,food
+11/21,Card Purchase 11/20 Carnegie Mellon Entrop Pittsburgh PA Card,-2.59,59.58,checking,20241218-statements-3066-.pdf,food
+11/22,Card Purchase 11/21 Carnegie Mellon Dining Pittsburgh PA Card,-25.98,44.07,checking,20241218-statements-3066-.pdf,food
+11/25,Card Purchase 11/22 Vend 1800-766-8728 Warren OH Card 5292,-2.6,2041.47,checking,20241218-statements-3066-.pdf,food
+11/27,Card Purchase 11/26 Sq *Shark's Grill Pittsburgh PA Card 5292,-7.49,2420.26,checking,20241218-statements-3066-.pdf,food
+11/27,Card Purchase 11/26 Sq *Stuntpig Pittsburgh PA Card 5292,-13.91,2364.85,checking,20241218-statements-3066-.pdf,food
+12/02,Card Purchase 11/29 Salem's Market Cmu Pittsburgh PA Card 5292,-23.94,2307.71,checking,20241218-statements-3066-.pdf,food
+12/02,Card Purchase 11/29 Salem's Market Cmu Pittsburgh PA Card 5292,-9.99,2331.65,checking,20241218-statements-3066-.pdf,food
+12/02,Card Purchase 11/30 Tst*Sushi Fuku 2 Pittsburgh PA Card 5292,-5.46,2288.87,checking,20241218-statements-3066-.pdf,food
+12/02,Card Purchase With Pin 11/30 7-Eleven Pittsburgh PA Card 5292,-13.38,2294.33,checking,20241218-statements-3066-.pdf,food
+12/03,Card Purchase 12/02 Salem's Market Cmu Pittsburgh PA Card 5292,-14.97,1723.9,checking,20241218-statements-3066-.pdf,food
+12/05,Card Purchase 12/04 Carnegie Mellon Dining Pittsburgh PA Card,-24.98,1656.62,checking,20241218-statements-3066-.pdf,food
+12/09,Card Purchase 12/07 Tst*Sushi Fuku 2 Pittsburgh PA Card 5292,-2.41,1243.94,checking,20241218-statements-3066-.pdf,food
+12/09,Card Purchase 12/08 Carnegie Mellon Dining Pittsburgh PA Card,-24.06,1185.48,checking,20241218-statements-3066-.pdf,food
+12/11,Zelle Payment To Siddhant 23013514026,-87,1066.39,checking,20241218-statements-3066-.pdf,food
+12/11,Zelle Payment To Vaibhav Panchal 23013542204,-21,1045.39,checking,20241218-statements-3066-.pdf,food
+12/12,Card Purchase 12/11 Carnegie Mellon Dining Pittsburgh PA Card,-10.25,1035.14,checking,20241218-statements-3066-.pdf,food
+12/16,Card Purchase 12/15 It's Dogg'N It Pittsburgh PA Card 5292,-7.99,967.03,checking,20241218-statements-3066-.pdf,food
+12/24,Card Purchase 12/22 Thai And Noodle Outlet Pittsburgh PA Card,-35,827.65,checking,20250121-statements-3066-.pdf,food
+12/26,Card Purchase 12/25 Sq *Berry Fresh Pittsburgh PA Card 5292,-6.89,803.12,checking,20250121-statements-3066-.pdf,food
+12/26,Card Purchase 12/25 Turkish Kebab House Pittsburgh PA Card 5292,-24.39,778.73,checking,20250121-statements-3066-.pdf,food
+12/30,Card Purchase 12/28 Sq *Commonplace Coffee Pittsburgh PA Card,-4.82,755.91,checking,20250121-statements-3066-.pdf,food
+12/30,Card Purchase 12/29 Popeyes 14445 Carlisle PA Card 5292,-2.64,753.27,checking,20250121-statements-3066-.pdf,food
+12/31,Card Purchase 12/30 Sp Siftcakesandcookie 191-75623433 NY Card,-16.64,736.63,checking,20250121-statements-3066-.pdf,food
+02/28,Discover E-Payment 6990 Web ID: 2510020270,-35,4.34,checking,20250319-statements-3066-.pdf,credit
+04/14,Discover E-Payment 6990 Web ID: 2510020270,-35,16,checking,20250417-statements-3066-.pdf,credit
+05/21,Discover E-Payment 6990 Web ID: 2510020270,-35,2.11,checking,20250618-statements-3066-.pdf,credit
+06/17,Discover E-Payment 6990 Web ID: 2510020270,-35,46.03,checking,20250618-statements-3066-.pdf,credit
