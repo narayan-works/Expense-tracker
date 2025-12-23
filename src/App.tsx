@@ -9,6 +9,8 @@ import { AICategorizer } from './utils/aiCategorizer';
 import type { Transaction, Category } from './types';
 import { LayoutDashboard, Settings, Key, Wand2, ArrowRight } from 'lucide-react';
 
+import { APP_CONFIG } from './constants';
+
 type WorkflowStep = 'UPLOAD' | 'REVIEW' | 'RESULT';
 
 function App() {
@@ -145,7 +147,7 @@ function App() {
                             <LayoutDashboard className="w-5 h-5" />
                         </div>
                         <h1 className="text-xl font-bold text-slate-900 tracking-tight">
-                            Chase Expense Tracker
+                            {APP_CONFIG.TITLE}
                         </h1>
                     </div>
                     <div className="flex items-center gap-4">

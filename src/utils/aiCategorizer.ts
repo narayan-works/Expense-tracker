@@ -1,24 +1,10 @@
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import type { Transaction, Category } from "../types";
+import { APP_CONFIG, CATEGORIES } from "../constants";
 
 // Rate limiting and batching constants
 const BATCH_SIZE = 50;
 const DELAY_BETWEEN_BATCHES_MS = 1000;
-
-const VALID_CATEGORIES = [
-    'Rent+Util',
-    'Food',
-    'Transport',
-    'Entertainment',
-    'Shopping',
-    'Credit Card Payment',
-    'Tuition',
-    'Earnings',
-    'Credited Amount',
-    'Groceries',
-    'Internal Transfer',
-    'Uncategorized'
-];
 
 export class AICategorizer {
     private genAI: GoogleGenerativeAI;
@@ -27,7 +13,7 @@ export class AICategorizer {
 
     constructor(apiKey: string) {
         this.genAI = new GoogleGenerativeAI(apiKey);
-        this.model = this.genAI.getGenerativeModel({ model: "gemini-3-flash" });
+        this.model = this.genAI.getGenerativeModel({ model: APP_CONFIG.GEMINI_MODEL });
     }
 
     async categorizeTransactions(transactions: Transaction[]): Promise<Transaction[]> {
@@ -58,7 +44,7 @@ export class AICategorizer {
     private async processBatch(batch: Transaction[]): Promise<Transaction[]> {
         const prompt = `
       You are an expert financial assistant. Categorize the following transactions into these exact categories: 
-      [${VALID_CATEGORIES.join(', ')}].
+      [${CATEGORIES.join(', ')}].
       
       Specific Rules:
       1. "Internal Transfer": ONLY for transfers between user's own accounts (e.g. "Online Transfer", "Transfer to... ending in", "Payment to Chase Card").
@@ -88,7 +74,7 @@ export class AICategorizer {
             // Merge results back
             return batch.map(tx => {
                 const match = mappings.find(m => m.id === tx.id);
-                if (match && VALID_CATEGORIES.includes(match.category)) {
+                if (match && (CATEGORIES as readonly string[]).includes(match.category)) {
                     return { ...tx, category: match.category as Category };
                 }
                 return tx;

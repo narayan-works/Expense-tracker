@@ -1,16 +1,6 @@
-export type Category =
-    | 'Rent+Util'
-    | 'Food'
-    | 'Transport'
-    | 'Entertainment'
-    | 'Shopping'
-    | 'Credit Card Payment'
-    | 'Tuition'
-    | 'Earnings'
-    | 'Credited Amount'
-    | 'Groceries'
-    | 'Internal Transfer'
-    | 'Uncategorized';
+import { CATEGORIES } from './constants';
+
+export type Category = typeof CATEGORIES[number];
 
 export interface Transaction {
     id: string;
